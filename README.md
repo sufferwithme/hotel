@@ -4,13 +4,13 @@
 
 ## Как запустить
 
-1. В XAMPP запустить MySQL, в phpMyAdmin импортировать файл `hotel-backend/database/hotel.sql`.
-2. В папке `hotel-backend` скопировать `.env.example` в `.env`, затем выполнить:
+1. В XAMPP запустить MySQL, в phpMyAdmin импортировать файл `hotel_backend/database/hotel.sql`.
+2. В папке `hotel_backend` скопировать `.env.example` в `.env`, затем выполнить:
    ```
    npm install
    npm run start:dev
    ```
-3. В папке `hotel-frontend` выполнить:
+3. В папке `hotel_frontend` выполнить:
    ```
    npm install
    npm run dev
